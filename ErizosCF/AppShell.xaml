@@ -19,4 +19,8 @@
     <FlyoutItem Title="Comparar Equipos">
         <ShellContent ContentTemplate="{DataTemplate views:CompareTeamPage}" />
     </FlyoutItem>
+
+    <FlyoutItem Title="Historial de Hitos">
+        <ShellContent ContentTemplate="{DataTemplate views:HitosPage}" />
+    </FlyoutItem>
 </Shell>

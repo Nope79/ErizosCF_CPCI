@@ -69,6 +69,12 @@ build_metadata.AdditionalFiles.ManifestResourceName = ErizosCF.Views.DashBoardPa
 build_metadata.AdditionalFiles.TargetPath = Views\DashBoardPage.xaml
 build_metadata.AdditionalFiles.RelativePath = Views\DashBoardPage.xaml
 
+[C:/Users/nopes/Downloads/CHIO_PROJECT-main/CHIO_PROJECT-main/ErizosCF/Views/HitosPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ErizosCF.Views.HitosPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\HitosPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\HitosPage.xaml
+
 [C:/Users/nopes/Downloads/CHIO_PROJECT-main/CHIO_PROJECT-main/ErizosCF/Views/UserManagementPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ErizosCF.Views.UserManagementPage.xaml

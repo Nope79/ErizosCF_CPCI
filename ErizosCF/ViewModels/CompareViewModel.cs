@@ -198,20 +198,21 @@ namespace ErizosCF.ViewModels
                         {
                             Label = (i + 1).ToString(),
                             ValueLabel = Analytics1.RatingHistory[i].NewRating.ToString(),
-                            Color = SKColor.Parse("#FF6B6B")
+                            Color = SKColor.Parse("#FF6B6B"),
+                            ValueLabelColor = SKColor.Parse("#FFFFFF")
                         });
                     }
 
                     RatingChart1 = new LineChart
                     {
                         Entries = entries,
-                        LabelTextSize = 20,
-                        ValueLabelTextSize = 16,
+                        LabelTextSize = 24,
                         IsAnimated = true,
                         Margin = 15,
                         PointSize = 8,
                         LineSize = 3,
-                        BackgroundColor = SKColor.Parse("#2A2A3A")
+                        BackgroundColor = SKColor.Parse("#2A2A3A"),
+                        LabelColor = SKColor.Parse("#FFFFFF")
                     };
                 }
 
@@ -226,20 +227,21 @@ namespace ErizosCF.ViewModels
                         {
                             Label = (i + 1).ToString(),
                             ValueLabel = Analytics2.RatingHistory[i].NewRating.ToString(),
-                            Color = SKColor.Parse("#4ECDC4")
+                            Color = SKColor.Parse("#4ECDC4"),
+                            ValueLabelColor = SKColor.Parse("#FFFFFF")
                         });
                     }
 
                     RatingChart2 = new LineChart
                     {
                         Entries = entries,
-                        LabelTextSize = 20,
-                        ValueLabelTextSize = 16,
+                        LabelTextSize = 24,
                         IsAnimated = true,
                         Margin = 15,
                         PointSize = 8,
                         LineSize = 3,
-                        BackgroundColor = SKColor.Parse("#2A2A3A")
+                        BackgroundColor = SKColor.Parse("#2A2A3A"),
+                        LabelColor = SKColor.Parse("#FFFFFF")
                     };
                 }
 
@@ -262,6 +264,7 @@ namespace ErizosCF.ViewModels
                             Label = tag.Tag.Length > 15 ? tag.Tag.Substring(0, 12) + ".." : tag.Tag,
                             ValueLabel = tag.Count.ToString(),
                             Color = color,
+                            ValueLabelColor = SKColor.Parse("#FFFFFF"),
                             TextColor = SKColor.Parse("#FFFFFF")
                         });
                     }
@@ -272,7 +275,7 @@ namespace ErizosCF.ViewModels
                         IsAnimated = true,
                         AnimationDuration = TimeSpan.FromMilliseconds(800),
                         BackgroundColor = SKColor.Parse("#2A2A3A"),
-                        LabelTextSize = 17,
+                        LabelTextSize = 20,
                         Margin = 10,
                         HoleRadius = 0.35f,
                         LabelColor = SKColor.Parse("#FFFFFF")
@@ -298,6 +301,7 @@ namespace ErizosCF.ViewModels
                             Label = tag.Tag.Length > 15 ? tag.Tag.Substring(0, 12) + ".." : tag.Tag,
                             ValueLabel = tag.Count.ToString(),
                             Color = color,
+                            ValueLabelColor = SKColor.Parse("#FFFFFF"),
                             TextColor = SKColor.Parse("#FFFFFF")
                         });
                     }
@@ -308,7 +312,7 @@ namespace ErizosCF.ViewModels
                         IsAnimated = true,
                         AnimationDuration = TimeSpan.FromMilliseconds(800),
                         BackgroundColor = SKColor.Parse("#2A2A3A"),
-                        LabelTextSize = 17,
+                        LabelTextSize = 20,
                         Margin = 10,
                         HoleRadius = 0.35f,
                         LabelColor = SKColor.Parse("#FFFFFF")
@@ -324,7 +328,8 @@ namespace ErizosCF.ViewModels
                         {
                             Label = d.Difficulty.ToString(),
                             ValueLabel = d.Count.ToString(),
-                            Color = SKColor.Parse("#FF6B6B")
+                            Color = SKColor.Parse("#FF6B6B"),
+                            ValueLabelColor = SKColor.Parse("#FFFFFF")
                         }).ToList();
 
                     DifficultyChart1 = new BarChart
@@ -333,7 +338,8 @@ namespace ErizosCF.ViewModels
                         IsAnimated = true,
                         BackgroundColor = SKColor.Parse("#2A2A3A"),
                         LabelTextSize = 20,
-                        Margin = 10
+                        Margin = 10,
+                        LabelColor = SKColor.Parse("#FFFFFF")
                     };
                 }
 
@@ -346,7 +352,8 @@ namespace ErizosCF.ViewModels
                         {
                             Label = d.Difficulty.ToString(),
                             ValueLabel = d.Count.ToString(),
-                            Color = SKColor.Parse("#4ECDC4")
+                            Color = SKColor.Parse("#4ECDC4"),
+                            ValueLabelColor = SKColor.Parse("#FFFFFF")
                         }).ToList();
 
                     DifficultyChart2 = new BarChart
@@ -355,7 +362,8 @@ namespace ErizosCF.ViewModels
                         IsAnimated = true,
                         BackgroundColor = SKColor.Parse("#2A2A3A"),
                         LabelTextSize = 20,
-                        Margin = 10
+                        Margin = 10,
+                        LabelColor = SKColor.Parse("#FFFFFF")
                     };
                 }
 

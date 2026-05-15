@@ -57,9 +57,16 @@
         </ResourceDictionary>
     </ContentPage.Resources>
 
-    <StackLayout>
+    <!-- Scroll principal que permite scroll vertical y horizontal en toda la página -->
+    <ScrollView>
+        <ScrollView.Orientation>
+            <OnIdiom x:TypeArguments="ScrollOrientation">
+                <OnIdiom.Default>Both</OnIdiom.Default>
+            </OnIdiom>
+        </ScrollView.Orientation>
 
         <HorizontalStackLayout>
+
             <VerticalStackLayout Spacing="10" Padding="10,0,10,0">
 
 
@@ -475,5 +482,5 @@
 
             </VerticalStackLayout>
         </HorizontalStackLayout>
-    </StackLayout>
+    </ScrollView>
 </ContentPage>
